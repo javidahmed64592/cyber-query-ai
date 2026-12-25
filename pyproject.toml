@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
     "bleach>=6.4.0",
-    "langchain>=1.7.0",
+    "langchain>=1.7.1",
     "langchain-community>=0.4.2",
     "langchain-ollama>=1.2.0",
     "langchain-text-splitters>=1.2.0",
