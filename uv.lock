@@ -2202,7 +2202,7 @@ wheels = [
 [[package]]
 name = "python-template-server"
 version = "0.1.3"
-source = { git = "https://github.com/javidahmed64592/python-template-server.git#b6f9acdfc14a43a1811b66e46289ff4a92848a14" }
+source = { git = "https://github.com/javidahmed64592/python-template-server.git#ea16bc2537e0dd3deffa8a577020fc9d84f07766" }
 dependencies = [
     { name = "cryptography" },
     { name = "fastapi" },
